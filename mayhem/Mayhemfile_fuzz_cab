@@ -1,0 +1,9 @@
+project: savantenvs/unshield
+target: fuzz_cab
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cab/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cab
+    libfuzzer: true
+    timeout: 5
